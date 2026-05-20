@@ -11,6 +11,6 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
-    Base:"/ORGAMEKV3",
+    base:"/ORGAMEKV3",
   },
 });
